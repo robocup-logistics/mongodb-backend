@@ -13,8 +13,10 @@ router.get("/", async (req, res, _) => {
       _id: new ObjectId(req.query.reportId),
     });
   } catch (err) {
-    console.error(err);
-  }
+      console.error("Fehler beim Laden des Reports:", err);
+      return res.status(500).json({ error: err.message });
+    }
+
 
   if (report) {
     res.status(200).json(report);

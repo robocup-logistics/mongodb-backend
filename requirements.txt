@@ -1,0 +1,9 @@
+jsonschema
+matplotlib
+numpy==2.3.5
+pandas==2.3.3
+pm4py
+pymongo==4.15.5
+python-dotenv
+scipy
+seaborn
