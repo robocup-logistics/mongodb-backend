@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/game_report/.venv/
